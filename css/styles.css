@@ -13,3 +13,12 @@ body {
     font-family: 'Expletus Sans';
     /* font-family: 'Azeret Mono'; */
 }
+.profile-pic {
+    width: 100%;
+    max-width: 270px;
+}
+@media (max-width: 575.98px) {
+    .profile-pic {
+        max-width: 200px;
+    }
+}
